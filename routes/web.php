@@ -24,3 +24,6 @@ $router->post('/users', 'UserController@add');
 $router->get('/users/{id}', 'UserController@show');
 $router->delete('/users/{id}', 'UserController@delete');
 $router->put('/users/{id}', 'UserController@update');
+Route::get('/', function () {
+    return view('home');
+});

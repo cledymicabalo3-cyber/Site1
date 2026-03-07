@@ -27,6 +27,9 @@ $app->withFacades();
 
 $app->withEloquent();
 
+$app->register(Illuminate\View\ViewServiceProvider::class);
+$app->configure('view');
+
 /*
 |--------------------------------------------------------------------------
 | Register Container Bindings
